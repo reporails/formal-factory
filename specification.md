@@ -6,7 +6,7 @@ Version 0.0.1, 2026-12-30. For discussion. Copyright 2026 Mészáros Gábor. Lic
 
 Many people have written down what an AI software factory is. The definitions differ, and it is hard to argue for one or against it.
 
-This specification gives a small set of defined words and builds the factory from them. Because its words are defined, you can disagree with this text precisely: name the sentence, and show the case that breaks it. A sentence can also be written as a formula, and a solver can be asked whether it follows. § 10 says how far we are with that.
+This specification gives a small set of defined words and builds the factory from them. Because its words are defined, you can disagree with this text precisely: name the sentence, and show the case that breaks it.
 
 It says what a factory is made of and what must hold in it. It does not say which tools, models or agents to use. It is meant as a shared layer in which any software factory can be expressed. To compare a factory with it, its structure is enough; its run history is not needed. The structure shows what a factory has and what it lacks. How well it does with what it has, only its own Records can show, and those stay with it.
 
@@ -292,32 +292,7 @@ One thing it does itself:
 
 The agent makes the work, the guards judge it, and the Engine changes the State.
 
-## 10. What stands behind it
-
-The definitions carry this text. We went through every point that we had listed as open ourselves, and each was answered by a definition or followed from one. We know of no open point in the definitions, and § 11 asks you to find one. What our formulas do not show yet is another matter. It follows here.
-
-**The solver**
-
-We use a solver to look for sentences that contradict each other or do not follow. It is a tool and not the condition for the text. 116 sentences of the definitions and rules are meant for it so far. For 47 the formulas say all that the sentence says. For 69 they still say less, and for some of those nothing yet (run of 2026-12-30).
-
-**Real failures**
-
-We collected 78 reports about failures of real systems, and we did not check all of them ourselves. 33 of them name no event that a rule could forbid: statistics, opinions and general claims. We asked of the other 45 whether the controls and the Subroutines rule them out:
-
-| answer | cases |
-|---|---|
-| ruled out by the controls | 4 |
-| ruled out by a Subroutine | 3 |
-| ruled out only by the way the case is worded | 1 |
-| not ruled out | 8 |
-| cannot be asked yet: our write-up of the case lacks a fact the question needs, or the rule as we wrote it says too little | 28 |
-| written down wrongly by us | 1 |
-
-So this says little yet about how good the factory is.
-
-**Not published yet:** the formulas, the checks and the write-ups of the cases behind it.
-
-## 11. How to argue with it
+## 10. How to argue with it
 
 Pick a sentence and do one of these:
 

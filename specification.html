@@ -12,7 +12,7 @@ li{margin:.35rem 0}
 <p>Version 0.0.1, 2026-12-30. For discussion. Copyright 2026 Mészáros Gábor. Licensed under the Apache License 2.0.</p><p>The same factory as a drawing: <a href="drawing.html">drawing.html</a>.</p>
 <h2>1. What this is for</h2>
 <p>Many people have written down what an AI software factory is. The definitions differ, and it is hard to argue for one or against it.</p>
-<p>This specification gives a small set of defined words and builds the factory from them. Because its words are defined, you can disagree with this text precisely: name the sentence, and show the case that breaks it. A sentence can also be written as a formula, and a solver can be asked whether it follows. § 10 says how far we are with that.</p>
+<p>This specification gives a small set of defined words and builds the factory from them. Because its words are defined, you can disagree with this text precisely: name the sentence, and show the case that breaks it.</p>
 <p>It says what a factory is made of and what must hold in it. It does not say which tools, models or agents to use. It is meant as a shared layer in which any software factory can be expressed. To compare a factory with it, its structure is enough; its run history is not needed. The structure shows what a factory has and what it lacks. How well it does with what it has, only its own Records can show, and those stay with it.</p>
 <h2>2. The definition</h2>
 <blockquote>
@@ -538,49 +538,7 @@ li{margin:.35rem 0}
 <li><strong>The change of State</strong>, when all five have passed and still stand.</li>
 </ul>
 <p>The agent makes the work, the guards judge it, and the Engine changes the State.</p>
-<h2>10. What stands behind it</h2>
-<p>The definitions carry this text. We went through every point that we had listed as open ourselves, and each was answered by a definition or followed from one. We know of no open point in the definitions, and § 11 asks you to find one. What our formulas do not show yet is another matter. It follows here.</p>
-<p><strong>The solver</strong></p>
-<p>We use a solver to look for sentences that contradict each other or do not follow. It is a tool and not the condition for the text. 116 sentences of the definitions and rules are meant for it so far. For 47 the formulas say all that the sentence says. For 69 they still say less, and for some of those nothing yet (run of 2026-12-30).</p>
-<p><strong>Real failures</strong></p>
-<p>We collected 78 reports about failures of real systems, and we did not check all of them ourselves. 33 of them name no event that a rule could forbid: statistics, opinions and general claims. We asked of the other 45 whether the controls and the Subroutines rule them out:</p>
-<table>
-<thead>
-<tr>
-<th>answer</th>
-<th>cases</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>ruled out by the controls</td>
-<td>4</td>
-</tr>
-<tr>
-<td>ruled out by a Subroutine</td>
-<td>3</td>
-</tr>
-<tr>
-<td>ruled out only by the way the case is worded</td>
-<td>1</td>
-</tr>
-<tr>
-<td>not ruled out</td>
-<td>8</td>
-</tr>
-<tr>
-<td>cannot be asked yet: our write-up of the case lacks a fact the question needs, or the rule as we wrote it says too little</td>
-<td>28</td>
-</tr>
-<tr>
-<td>written down wrongly by us</td>
-<td>1</td>
-</tr>
-</tbody>
-</table>
-<p>So this says little yet about how good the factory is.</p>
-<p><strong>Not published yet:</strong> the formulas, the checks and the write-ups of the cases behind it.</p>
-<h2>11. How to argue with it</h2>
+<h2>10. How to argue with it</h2>
 <p>Pick a sentence and do one of these:</p>
 <ul>
 <li>Describe a software factory that breaks an invariant sentence and that you would still call a software factory.</li>
