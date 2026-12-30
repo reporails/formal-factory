@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Arial, Liberation Sans, sans-serif"><style>.found{fill:#e6f4ec;stroke:#17704a}.partly{fill:#fffbe0;stroke:#8a6d00}.request{fill:#fdf0e3;stroke:#a84a04;stroke-dasharray:9 5}.missing{fill:#fff;stroke:#a61b4b;stroke-dasharray:3 6}</style><defs><marker id="m" markerWidth="16" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 7L0 14z" fill="#1b1f3b"/></marker></defs><rect width="1200" height="675" fill="#fff"/>
+<text x="50" y="62" font-size="36" fill="#1b1f3b" text-anchor="start" font-weight="bold">My setup, held against the Formal Factory</text>
+<text x="50" y="104" font-size="24" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{VERDICT}}</text>
+<rect class="{{INTENT_STATE}}" x="30" y="140" width="204" height="190" rx="4" stroke-width="3.5"/>
+<text x="132" y="176" font-size="22" fill="#1b1f3b" text-anchor="middle" font-weight="bold">State the Intent</text>
+<text x="132" y="204" font-size="16" fill="#565c7a" text-anchor="middle">{{INTENT_WHO}}</text>
+<text x="132" y="236" font-size="17" fill="#1b1f3b" text-anchor="middle">{{INTENT_1}}</text>
+<text x="132" y="260" font-size="17" fill="#1b1f3b" text-anchor="middle">{{INTENT_2}}</text>
+<text x="132" y="284" font-size="17" fill="#1b1f3b" text-anchor="middle">{{INTENT_3}}</text>
+<text x="132" y="316" font-size="17" fill="#1b1f3b" text-anchor="middle" font-weight="bold">{{INTENT_STATE}}</text>
+<path d="M234 235H260" stroke="#1b1f3b" stroke-width="4" marker-end="url(#m)"/>
+<rect class="{{GATHER_STATE}}" x="264" y="140" width="204" height="190" rx="4" stroke-width="3.5"/>
+<text x="366" y="176" font-size="22" fill="#1b1f3b" text-anchor="middle" font-weight="bold">Gather</text>
+<text x="366" y="204" font-size="16" fill="#565c7a" text-anchor="middle">{{GATHER_WHO}}</text>
+<text x="366" y="236" font-size="17" fill="#1b1f3b" text-anchor="middle">{{GATHER_1}}</text>
+<text x="366" y="260" font-size="17" fill="#1b1f3b" text-anchor="middle">{{GATHER_2}}</text>
+<text x="366" y="284" font-size="17" fill="#1b1f3b" text-anchor="middle">{{GATHER_3}}</text>
+<text x="366" y="316" font-size="17" fill="#1b1f3b" text-anchor="middle" font-weight="bold">{{GATHER_STATE}}</text>
+<path d="M468 235H494" stroke="#1b1f3b" stroke-width="4" marker-end="url(#m)"/>
+<rect class="{{MAKE_STATE}}" x="498" y="140" width="204" height="190" rx="4" stroke-width="3.5"/>
+<text x="600" y="176" font-size="22" fill="#1b1f3b" text-anchor="middle" font-weight="bold">Make</text>
+<text x="600" y="204" font-size="16" fill="#565c7a" text-anchor="middle">{{MAKE_WHO}}</text>
+<text x="600" y="236" font-size="17" fill="#1b1f3b" text-anchor="middle">{{MAKE_1}}</text>
+<text x="600" y="260" font-size="17" fill="#1b1f3b" text-anchor="middle">{{MAKE_2}}</text>
+<text x="600" y="284" font-size="17" fill="#1b1f3b" text-anchor="middle">{{MAKE_3}}</text>
+<text x="600" y="316" font-size="17" fill="#1b1f3b" text-anchor="middle" font-weight="bold">{{MAKE_STATE}}</text>
+<path d="M702 235H728" stroke="#1b1f3b" stroke-width="4" marker-end="url(#m)"/>
+<rect class="{{VALIDATE_STATE}}" x="732" y="140" width="204" height="190" rx="4" stroke-width="3.5"/>
+<text x="834" y="176" font-size="22" fill="#1b1f3b" text-anchor="middle" font-weight="bold">Validate</text>
+<text x="834" y="204" font-size="16" fill="#565c7a" text-anchor="middle">{{VALIDATE_WHO}}</text>
+<text x="834" y="236" font-size="17" fill="#1b1f3b" text-anchor="middle">{{VALIDATE_1}}</text>
+<text x="834" y="260" font-size="17" fill="#1b1f3b" text-anchor="middle">{{VALIDATE_2}}</text>
+<text x="834" y="284" font-size="17" fill="#1b1f3b" text-anchor="middle">{{VALIDATE_3}}</text>
+<text x="834" y="316" font-size="17" fill="#1b1f3b" text-anchor="middle" font-weight="bold">{{VALIDATE_STATE}}</text>
+<path d="M936 235H962" stroke="#1b1f3b" stroke-width="4" marker-end="url(#m)"/>
+<rect class="{{RECORD_STATE}}" x="966" y="140" width="204" height="190" rx="4" stroke-width="3.5"/>
+<text x="1068" y="176" font-size="22" fill="#1b1f3b" text-anchor="middle" font-weight="bold">Record</text>
+<text x="1068" y="204" font-size="16" fill="#565c7a" text-anchor="middle">{{RECORD_WHO}}</text>
+<text x="1068" y="236" font-size="17" fill="#1b1f3b" text-anchor="middle">{{RECORD_1}}</text>
+<text x="1068" y="260" font-size="17" fill="#1b1f3b" text-anchor="middle">{{RECORD_2}}</text>
+<text x="1068" y="284" font-size="17" fill="#1b1f3b" text-anchor="middle">{{RECORD_3}}</text>
+<text x="1068" y="316" font-size="17" fill="#1b1f3b" text-anchor="middle" font-weight="bold">{{RECORD_STATE}}</text>
+<text x="50" y="376" font-size="24" fill="#1b1f3b" text-anchor="start" font-weight="bold">What the factory you want has on top</text>
+<rect class="{{SPECIFY_STATE}}" x="30" y="396" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="44" y="423" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Specify</text>
+<text x="44" y="446" font-size="16" fill="#1b1f3b" text-anchor="start">{{SPECIFY_1}}</text>
+<text x="44" y="467" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{SPECIFY_STATE}}</text>
+<rect class="{{SCOPE_STATE}}" x="322" y="396" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="336" y="423" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Scope freeze</text>
+<text x="336" y="446" font-size="16" fill="#1b1f3b" text-anchor="start">{{SCOPE_1}}</text>
+<text x="336" y="467" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{SCOPE_STATE}}</text>
+<rect class="{{DISCLOSE_STATE}}" x="614" y="396" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="628" y="423" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Progressive disclosure</text>
+<text x="628" y="446" font-size="16" fill="#1b1f3b" text-anchor="start">{{DISCLOSE_1}}</text>
+<text x="628" y="467" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{DISCLOSE_STATE}}</text>
+<rect class="{{CHECK_STATE}}" x="906" y="396" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="920" y="423" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Independent check</text>
+<text x="920" y="446" font-size="16" fill="#1b1f3b" text-anchor="start">{{CHECK_1}}</text>
+<text x="920" y="467" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{CHECK_STATE}}</text>
+<rect class="{{APPROVE_STATE}}" x="30" y="492" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="44" y="519" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Approval gate</text>
+<text x="44" y="542" font-size="16" fill="#1b1f3b" text-anchor="start">{{APPROVE_1}}</text>
+<text x="44" y="563" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{APPROVE_STATE}}</text>
+<rect class="{{LEAK_STATE}}" x="322" y="492" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="336" y="519" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Find the leak</text>
+<text x="336" y="542" font-size="16" fill="#1b1f3b" text-anchor="start">{{LEAK_1}}</text>
+<text x="336" y="563" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{LEAK_STATE}}</text>
+<rect class="{{IMPROVE_STATE}}" x="614" y="492" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="628" y="519" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Improve</text>
+<text x="628" y="542" font-size="16" fill="#1b1f3b" text-anchor="start">{{IMPROVE_1}}</text>
+<text x="628" y="563" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{IMPROVE_STATE}}</text>
+<rect class="{{ENGINE_STATE}}" x="906" y="492" width="264" height="82" rx="4" stroke-width="3"/>
+<text x="920" y="519" font-size="19" fill="#1b1f3b" text-anchor="start" font-weight="bold">Engine</text>
+<text x="920" y="542" font-size="16" fill="#1b1f3b" text-anchor="start">{{ENGINE_1}}</text>
+<text x="920" y="563" font-size="16" fill="#1b1f3b" text-anchor="start" font-weight="bold">{{ENGINE_STATE}}</text>
+<rect class="found" x="50" y="604" width="26" height="20" stroke-width="3"/>
+<text x="86" y="620" font-size="16" fill="#565c7a" text-anchor="start">found: it holds</text>
+<rect class="partly" x="330" y="604" width="26" height="20" stroke-width="3"/>
+<text x="366" y="620" font-size="16" fill="#565c7a" text-anchor="start">partly: some of it holds</text>
+<rect class="request" x="600" y="604" width="26" height="20" stroke-width="3"/>
+<text x="636" y="620" font-size="16" fill="#565c7a" text-anchor="start">request: an agent is only asked to</text>
+<rect class="missing" x="930" y="604" width="26" height="20" stroke-width="3"/>
+<text x="966" y="620" font-size="16" fill="#565c7a" text-anchor="start">missing: nothing found</text>
+<text x="50" y="655" font-size="17" fill="#565c7a" text-anchor="start">Checked by my own agent with one prompt: github.com/reporails/formal-factory</text>
+</svg>
