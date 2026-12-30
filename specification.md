@@ -315,10 +315,7 @@ We collected 78 reports about failures of real systems, and we did not check all
 
 So this says little yet about how good the factory is.
 
-**Not done at all**
-
-- Nobody outside the project has read this text.
-- The formulas, the checks and the write-ups of the cases behind it are not published.
+**Not published yet:** the formulas, the checks and the write-ups of the cases behind it.
 
 ## 11. How to argue with it
 
