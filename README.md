@@ -7,7 +7,7 @@ A specification of the AI software factory. One set of defined words that fits a
 ![The smallest factory: state the Intent, gather, make, validate, record.](images/1-smallest-factory.png)
 
 - [The specification](specification.md), version 0.0.1
-- [The drawing](drawing.html): every part, one click to open it. Download the file and open it in your browser.
+- [The drawing](https://reporails.github.io/formal-factory/drawing.html): every part, one click to open it
 
 ## Try it on your own setup
 
